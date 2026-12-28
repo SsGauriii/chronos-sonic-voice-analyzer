@@ -1,0 +1,6 @@
+{
+  "name": "Chronos-Sonic Voice Analyzer",
+  "description": "Interactive voice analyzer that detects speaker gender, rejects female voices with 'Upload male voice.', estimates age for males, and unlocks emotion recognition for senior citizens over 60 with real-time oscilloscope and FFT spectrogram visuals.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
